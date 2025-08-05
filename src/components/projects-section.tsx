@@ -11,7 +11,7 @@ const projects = [
     description: 'Una plataforma web completa para cursos en línea, con gestión de usuarios, contenido interactivo, y sistema de progreso.',
     technologies: ['Next.js', 'React', 'TypeScript', 'Stripe', 'PostgreSQL'],
     role: 'Desarrollador Full-Stack',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     imageHint: 'e-learning platform',
     demoUrl: '#',
   },
@@ -20,7 +20,7 @@ const projects = [
     description: 'Aplicación para la gestión de inventario en tiempo real, optimizando procesos de entrada, salida y seguimiento de productos.',
     technologies: ['Node.js', 'Express', 'MongoDB', 'React'],
     role: 'Desarrollador Backend',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://plus.unsplash.com/premium_photo-1678565879444-f87c8bd9f241?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c29mdHdhcmV8ZW58MHx8MHx8fDA%3D',
     imageHint: 'inventory management',
     demoUrl: null,
   },
@@ -29,7 +29,7 @@ const projects = [
     description: 'Una red social móvil para que los viajeros compartan sus experiencias, fotos y consejos sobre destinos turísticos.',
     technologies: ['React Native', 'Firebase', 'Google Maps API'],
     role: 'Desarrollador Móvil',
-    imageUrl: 'https://placehold.co/600x400.png',
+    imageUrl: 'https://images.unsplash.com/photo-1619410283995-43d9134e7656?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fHNvZnR3YXJlfGVufDB8fDB8fHww',
     imageHint: 'social network travel',
     demoUrl: '#',
   }
@@ -53,8 +53,8 @@ export function ProjectsSection() {
             </div>
             <div className="p-6 flex flex-col flex-grow">
               <CardHeader className="p-0 mb-4">
-                  <CardTitle className="font-headline">{project.title}</CardTitle>
-                  <CardDescription className="text-primary font-semibold">{project.role}</CardDescription>
+                <CardTitle className="font-headline">{project.title}</CardTitle>
+                <CardDescription className="text-primary font-semibold">{project.role}</CardDescription>
               </CardHeader>
               <CardContent className="p-0 flex-grow">
                 <p className="text-muted-foreground text-sm mb-4">{project.description}</p>
