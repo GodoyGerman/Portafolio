@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import fotoPerfil from '../assets/Foto.png';
+
 
 
 
@@ -10,7 +10,7 @@ export function HomeSection() {
     <section id="home" className="text-center scroll-mt-24">
       <div className="relative w-40 h-40 mx-auto mb-6">
         <Image
-          src={fotoPerfil}
+          src="/Foto.png"   // Ruta relativa a la carpeta public
           alt="Foto de perfil"
           width={160}
           height={160}
