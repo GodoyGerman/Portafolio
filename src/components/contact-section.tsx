@@ -59,19 +59,19 @@ export function ContactSection() {
           </div>
           <div className="flex flex-col gap-4 w-full max-w-xs">
             <Button asChild variant="outline" className="justify-start gap-3 p-6 text-base">
-              <Link href="mailto:tuemail@example.com" target="_blank">
+              <Link href="mailto:german.godoyb93@gmail.com" target="_blank">
                 <Mail className="text-primary"/>
                 Correo Electrónico
               </Link>
             </Button>
             <Button asChild variant="outline" className="justify-start gap-3 p-6 text-base">
-              <Link href="https://linkedin.com/in/tu-usuario" target="_blank">
+              <Link href="https://www.linkedin.com/in/german-h-godoy-barragan-1a909b196/" target="_blank">
                 <Linkedin className="text-primary" />
                 LinkedIn
               </Link>
             </Button>
             <Button asChild variant="outline" className="justify-start gap-3 p-6 text-base">
-              <Link href="https://wa.me/1234567890" target="_blank">
+              <Link href="https://wa.me/3192266495" target="_blank">
                 <Phone className="text-primary" />
                 WhatsApp
               </Link>

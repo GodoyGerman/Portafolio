@@ -17,10 +17,10 @@ export function HomeSection() {
         />
       </div>
       <h1 className="font-headline text-4xl md:text-5xl font-bold text-foreground">
-        Tu Nombre Completo
+        Germán Godoy
       </h1>
       <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-        Desarrollador de Software Full-Stack apasionado por crear soluciones tecnológicas innovadoras y eficientes que impulsan el crecimiento empresarial.
+        Ingeniero de Software Full-Stack apasionado por crear soluciones tecnológicas innovadoras y eficientes que impulsan el crecimiento empresarial.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
         <Button asChild size="lg">

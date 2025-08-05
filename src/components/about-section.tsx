@@ -19,7 +19,7 @@ export function AboutSection() {
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground">
-              Soy un desarrollador de software con experiencia en la creación de aplicaciones web completas. Mi viaje en la programación comenzó con la curiosidad de cómo funcionan las cosas en internet, y rápidamente se convirtió en una pasión por construir productos digitales que sean tanto funcionales como estéticamente agradables. Disfruto resolviendo problemas complejos y aprendiendo continuamente sobre nuevas tecnologías.
+              Soy un ingeniero de software con experiencia en la creación de aplicaciones web completas. Mi viaje en la programación comenzó con la curiosidad de cómo funcionan las cosas en internet, y rápidamente se convirtió en una pasión por construir productos digitales que sean tanto funcionales como estéticamente agradables. Disfruto resolviendo problemas complejos y aprendiendo continuamente sobre nuevas tecnologías.
             </p>
           </CardContent>
         </Card>
